@@ -67,8 +67,8 @@
 | dying_world:research_gate_end_derelict | dying_world:research_gates | 131 | beard_box | 4/56 | zombie,skeleton,enderman | True |
 | dying_world:research_gate_nether | dying_world:research_gates | 131 | beard_box | 4/56 | zombified_piglin | True |
 | dying_world:research_gate_nether_derelict | dying_world:research_gates | 131 | beard_box | 4/56 | zombie,skeleton,zombified_piglin | True |
-| dying_world:research_nether | dying_world:research_nether_stations | 10 | beard_box | 4/56 | zombie,skeleton,wither_skeleton | True |
-| dying_world:research_nether_derelict | dying_world:research_nether_stations | 10 | beard_box | 4/56 | zombie,skeleton,wither_skeleton | True |
+| dying_world:research_nether | dying_world:research_nether_stations | 10 | beard_box | 4/56 | zombie,skeleton,wither_skeleton | type lithostitched:jigsaw |
+| dying_world:research_nether_derelict | dying_world:research_nether_stations | 10 | beard_box | 4/56 | zombie,skeleton,wither_skeleton | type lithostitched:jigsaw |
 | dying_world:researcher_cabin | dying_world:landmarks | 31 | beard_thin | -/- | - | type tarbound:dry_land |
 | dying_world:road_sign | dying_world:road_signs | 136 | beard_thin | -/- | - | type supplementaries:road_sign |
 | dying_world:ruined_chapel | dying_world:landmarks | 42 | beard_thin | 1/40 | skeleton,zombie | True |
@@ -110,7 +110,7 @@ Biomes in MORE than one survivor-village family (overlap): -
 
 ## Other namespaces referenced from our JSON (biome ids, blocks, types)
 
-regions_unexplored 355, atmospheric 85, environmental 52, windswept 52, autumnity 14, incision 7, hallmarked 6, lodestone 3, mobrules 2, realmrpg_skeletons 2, supplementaries 2, caverns_and_chasms 1
+regions_unexplored 355, atmospheric 85, environmental 52, windswept 52, autumnity 14, incision 7, lithostitched 6, hallmarked 6, lodestone 3, supplementaries 2, mobrules 2, realmrpg_skeletons 2, caverns_and_chasms 1
 
 ## Issues (0)
 

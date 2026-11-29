@@ -47,8 +47,8 @@
 | research_gate_end_derelict | 16 | 4509 | 2% | 0% | 13 | ok |
 | research_gate_nether | 16 | 4535 | 1% | 0% | 24 | ok |
 | research_gate_nether_derelict | 16 | 4522 | 1% | 0% | 14 | ok |
-| research_nether | 17 | 6155 | 1% | 0% | 24 | ok |
-| research_nether_derelict | 17 | 6143 | 1% | 0% | 15 | ok |
+| research_nether | (lithostitched:delegating) | | | | | vanilla/mod code structure |
+| research_nether_derelict | (lithostitched:delegating) | | | | | vanilla/mod code structure |
 | researcher_cabin | 3 | 634 | 0% | 0% | 2 | ok |
 | road_sign | (supplementaries:road_sign) | | | | | vanilla/mod code structure |
 | ruined_chapel | 1 | 1207 | 0% | 0% | 3 | ok |

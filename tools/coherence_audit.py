@@ -61,6 +61,7 @@ L += ["", "## Structures (ours)", "", "| structure | set | biomes | adapt | size
 cover = defaultdict(set)
 for n in sorted(x for x in names if x.startswith("data/dying_world/worldgen/structure/")):
     sid = "dying_world:" + n.split("worldgen/structure/")[1][:-5]; j = J(n)
+    if j.get("type") == "lithostitched:delegating": j = j["delegate"]      # 9-95
     b = biomes_of(j["biomes"]) if isinstance(j["biomes"], str) else set(j["biomes"])
     sp = [s["type"].split(":")[1] for s in j.get("spawn_overrides", {}).get("monster", {}).get("spawns", [])]
     pool = j.get("start_pool") or j.get("structure", "")
