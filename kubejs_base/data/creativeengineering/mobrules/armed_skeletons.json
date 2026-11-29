@@ -1,0 +1,40 @@
+{
+  "_comment": "Creative Engineering default (only read when Mob Rules is installed): some skeletons and strays carry black-powder guns. Turn off: override this file in a datapack with \"enabled\": false.",
+  "priority": -10,
+  "group": "creativeengineering_arms",
+  "conditions": {
+    "mobs": [
+      "minecraft:skeleton",
+      "minecraft:stray"
+    ],
+    "spawn_types": [
+      "natural",
+      "structure",
+      "spawner"
+    ],
+    "chance": 0.15
+  },
+  "equipment": {
+    "mainhand": [
+      {
+        "item": "creativeengineering:musket",
+        "weight": 3
+      },
+      {
+        "item": "creativeengineering:flintlock_pistol",
+        "weight": 3
+      },
+      {
+        "item": "creativeengineering:pipe_pistol",
+        "weight": 2
+      },
+      {
+        "item": "creativeengineering:blunderbuss",
+        "weight": 1
+      }
+    ],
+    "drop_chance": {
+      "mainhand": 0.25
+    }
+  }
+}

@@ -8,4 +8,4 @@
 	#Max distance (blocks) at which beams are drawn.
 	# Default: 48
 	# Range: 8 ~ 256
-	Range = 48
+	Range = 32

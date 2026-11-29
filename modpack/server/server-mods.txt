@@ -62,7 +62,7 @@ ede963781ca5bf49c5117031087b8085043c7ab3 https://edge.forgecdn.net/files/8631/98
 67ffcb61207a7dbc6b1e70f0473ddbacb19d44eb https://edge.forgecdn.net/files/8900/055/CreateDragonsPlus-1.11.9.jar
 928e9428ee92d07426c296b04a7fffb1e737e290 https://edge.forgecdn.net/files/8496/246/createpropulsion-1.1.5.jar
 5257686b00b3c1ed79737411577914eac182dde4 https://edge.forgecdn.net/files/8086/425/createultimine-1.21.1-neoforge-1.3.2.jar
-d641547cb7613b8a75e75cb62d34873a40d8de67 https://edge.forgecdn.net/files/9828/689/cultivar-0.2.16.jar
+20e1e114f744deca4fa72b67955e813bcd1433ff https://edge.forgecdn.net/files/9873/659/cultivar-0.2.17.jar
 6c2d786a161f49470dad92b2edaefdac38a1e79b https://edge.forgecdn.net/files/8889/050/cupboard-1.21.1-4.2.jar
 418fcd42e3a7844c9bdc71c9b6401fdb3894e0c4 https://edge.forgecdn.net/files/6529/130/curios-neoforge-9.5.1%2B1.21.1.jar
 550f272c140566f0961c1bb3fdfb1a6272be30dd https://edge.forgecdn.net/files/5731/913/CutThrough-v21.1.0-1.21.1-NeoForge.jar

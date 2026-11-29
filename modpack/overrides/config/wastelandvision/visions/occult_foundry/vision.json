@@ -662,6 +662,16 @@
     }
   },
   "rules": [
+  {
+      "_comment": "Keep Coke Oven and Blast Furnace brick blocks untouched by vision recoloring.",
+      "if": {
+        "blocks": [
+          "creativeengineering:coke_oven_bricks",
+          "creativeengineering:blast_furnace_bricks"
+        ]
+      },
+      "then": "keep"
+    },
     {
       "_comment": "The Nether keeps its fungus wood.",
       "if": {

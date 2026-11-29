@@ -1,0 +1,42 @@
+{
+  "_comment": "Creative Engineering default (Mob Rules only): away from world spawn, a few zombies scavenged a gun. Turn off with \"enabled\": false in a datapack override.",
+  "priority": -10,
+  "group": "creativeengineering_arms",
+  "conditions": {
+    "mobs": [
+      "minecraft:zombie",
+      "minecraft:husk"
+    ],
+    "spawn_types": [
+      "natural",
+      "structure",
+      "spawner"
+    ],
+    "distance_from_spawn": {
+      "min": 1500
+    },
+    "chance": 0.15
+  },
+  "equipment": {
+    "mainhand": [
+      {
+        "item": "creativeengineering:pipe_pistol",
+        "weight": 4
+      },
+      {
+        "item": "creativeengineering:scrap_shotgun",
+        "weight": 2
+      },
+      {
+        "item": "creativeengineering:flintlock_pistol",
+        "weight": 2
+      }
+    ],
+    "drop_chance": {
+      "mainhand": 0.50
+    }
+  },
+  "add_tags": [
+    "creativeengineering.rookie"
+  ]
+}

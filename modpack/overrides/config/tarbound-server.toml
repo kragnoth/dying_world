@@ -110,7 +110,7 @@
 	#Radius (in blocks, a sphere) of a Reliquary's hoard. 4 covers a Create fan's full processing run.
 	# Default: 4.0
 	# Range: 1.0 ~ 16.0
-	antiMagnetRadius = 3.0
+	antiMagnetRadius = 4.0
 
 [spirit_board]
 	#How far (in blocks) a Spirit Board reaches its radio. 0 = anywhere in the same dimension.

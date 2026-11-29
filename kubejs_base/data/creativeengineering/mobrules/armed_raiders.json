@@ -1,0 +1,47 @@
+{
+  "_comment": "Creative Engineering default (Mob Rules only): pillager patrols and raid waves bring frontier and workshop guns.",
+  "priority": -10,
+  "group": "creativeengineering_arms",
+  "conditions": {
+    "mobs": [
+      "minecraft:pillager",
+      "minecraft:vindicator"
+    ],
+    "spawn_types": [
+      "patrol",
+      "event"
+    ],
+    "chance": 0.3
+  },
+  "equipment": {
+    "mainhand": [
+      {
+        "item": "creativeengineering:lever_rifle",
+        "weight": 3
+      },
+      {
+        "item": "creativeengineering:six_shot_revolver",
+        "weight": 3
+      },
+      {
+        "item": "creativeengineering:coach_gun",
+        "weight": 2
+      },
+      {
+        "item": "creativeengineering:bolt_action_rifle",
+        "weight": 2
+      },
+      {
+        "item": "creativeengineering:pump_shotgun",
+        "weight": 2
+      },
+      {
+        "item": "creativeengineering:trench_smg",
+        "weight": 1
+      }
+    ],
+    "drop_chance": {
+      "mainhand": 0.20
+    }
+  }
+}

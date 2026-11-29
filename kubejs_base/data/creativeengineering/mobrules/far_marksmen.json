@@ -1,0 +1,40 @@
+{
+  "_comment": "Creative Engineering default (Mob Rules only): far from world spawn, a rare skeleton marksman with a rifle and a sharp eye.",
+  "priority": -5,
+  "group": "creativeengineering_arms",
+  "conditions": {
+    "mobs": [
+      "minecraft:skeleton",
+      "minecraft:stray"
+    ],
+    "spawn_types": [
+      "natural"
+    ],
+    "distance_from_spawn": {
+      "min": 2500
+    },
+    "chance": 0.03
+  },
+  "equipment": {
+    "mainhand": [
+      {
+        "item": "creativeengineering:bolt_action_rifle",
+        "weight": 3
+      },
+      {
+        "item": "creativeengineering:marksman_rifle",
+        "weight": 1
+      },
+      {
+        "item": "creativeengineering:lever_rifle",
+        "weight": 2
+      }
+    ],
+    "drop_chance": {
+      "mainhand": 0.75
+    }
+  },
+  "add_tags": [
+    "creativeengineering.marksman"
+  ]
+}

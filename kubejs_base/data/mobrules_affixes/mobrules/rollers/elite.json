@@ -36,14 +36,41 @@
   "loot": {
     "drops": [
       {
-        "item": "minecraft:emerald",
-        "count": [
-          1,
-          2
-        ],
-        "chance": 0.5,
-        "player_kill_only": true,
-        "per_looting": 0.5
+        "item": "hallmarked:parcel",
+        "components": { "hallmarked:parcel": "hallmarked.parcel.bundle_of_arms" },
+        "chance": 0.03,
+        "player_kill_only": false
+      },
+      {
+        "item": "hallmarked:parcel",
+        "components": { "hallmarked:parcel": "hallmarked.parcel.bundle_of_harness" },
+        "chance": 0.03,
+        "player_kill_only": false
+      },
+      {
+        "item": "hallmarked:parcel",
+        "components": { "hallmarked:parcel": "hallmarked.parcel.trinket_casket" },
+        "chance": 0.015,
+        "player_kill_only": false
+      },
+      {
+        "item": "hallmarked:parcel",
+        "components": { "hallmarked:parcel": "hallmarked.parcel.sealed_crate" },
+        "chance": 0.025,
+        "player_kill_only": false
+      },
+      {
+        "item": "hallmarked:parcel",
+        "components": { "hallmarked:parcel": "hallmarked.parcel.banded_strongbox" },
+        "chance": 0.01,
+        "player_kill_only": false
+      },
+      {
+        "item": "hallmarked:parcel",
+        "name": "Champion's Spoils",
+        "components": { "hallmarked:parcel": "hallmarked.parcel.sworn_parcel" },
+        "chance": 0.01,
+        "player_kill_only": false
       }
     ],
     "xp": {

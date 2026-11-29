@@ -41,12 +41,7 @@
       "multiply": 1.5
     }
   },
-  "persistent": true,
-  "boss_bar": {
-    "color": "red",
-    "style": "notched_10",
-    "range": 32
-  },
+  "persistent": false,
   "equipment": {
     "drop_chance": {
       "all": 0
@@ -61,16 +56,26 @@
           2
         ],
         "chance": 0.5,
-        "player_kill_only": true
+        "player_kill_only": false
       },
       {
-        "item": "minecraft:emerald",
-        "count": [
-          3,
-          6
-        ],
-        "player_kill_only": true,
-        "per_looting": 1
+        "item": "hallmarked:parcel",
+        "name": "Champion's Spoils",
+        "components": { "hallmarked:parcel": "hallmarked.parcel.sworn_parcel" },
+        "chance": 1.0,
+        "player_kill_only": false
+      },
+      {
+        "item": "hallmarked:parcel",
+        "components": { "hallmarked:parcel": "hallmarked.parcel.banded_strongbox" },
+        "chance": 0.35,
+        "player_kill_only": false
+      },
+      {
+        "item": "hallmarked:parcel",
+        "components": { "hallmarked:parcel": "hallmarked.parcel.nameless_reliquary" },
+        "chance": 0.1,
+        "player_kill_only": false
       },
       {
         "item": "minecraft:experience_bottle",
@@ -78,7 +83,7 @@
           2,
           4
         ],
-        "player_kill_only": true
+        "player_kill_only": false
       }
     ],
     "tables": [
