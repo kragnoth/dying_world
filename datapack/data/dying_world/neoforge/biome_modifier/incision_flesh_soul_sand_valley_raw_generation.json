@@ -1,0 +1,8 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:soul_sand_valley",
+  "features": [
+    "dying_world:incision/soul_sand_valley/nerve_1"
+  ],
+  "step": "raw_generation"
+}

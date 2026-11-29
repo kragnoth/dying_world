@@ -56,7 +56,7 @@ Generators need `reference/*.zip` (`tools/make_reference.py`). Superseded, don't
 1, 3b, 3b2, 3c4, 3c5, 4_1, 4_2a, 4_2b, 9_9, 4_2c, 4_2e, 4_2s, 4_3a, 5_1, 6_1,
 8_2, 8_3, 8_4, 8_5, 8_6, 7_1, 7_2, 8_8, 8_11, 9_1, 9_2, 9_3, 9_4, 9_5, 9_6, 9_7, 9_8, 9_10,
 9_11, 9_12, 9_34, 9_35, 9_36, 9_44, 9_13, 9_15, 9_18, 9_23, 9_21, 9_24, 9_29, 9_25, 9_27, 9_26, 9_28,
-9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 8_9, build, coherence_audit, theme_audit
+9_14, 9_20, 9_19, 9_22, 9_16, 9_33, 9_76, 9_78, 9_82, 9_83, 9_91, 9_92, 9_93, 9_95, 9_96, 8_9, build, coherence_audit, theme_audit
 ```
 - Independent of the structure chain (any order after the above): 9_43, 9_45 to 9_53 (uniques, skill tree, vision config,
   mobrules, sets, Hollow Sight).
@@ -65,6 +65,8 @@ Generators need `reference/*.zip` (`tools/make_reference.py`). Superseded, don't
 
 ## Open items
 **Verify in game** (none of these could be checked on a headless server):
+- Incision (9-96 + kskills_perks 1.3.0): no Eroded Yards in new Nether chunks; flesh pockets in Crimson Forest / Soul
+  Sand Valley (density OK?); Purger/See/Seer spawn; no Thump, no Mooch, no weatherrack pillars.
 - Nether stations (9-95): world loads (Lithostitched structure codecs); stations stand on cavern floors, none above
   lava-sea floors or in the ceiling; `/place structure dying_world:research_nether` in a big cavern.
 - Terrain (9-92): worlds load; gentler hills/mountains, no floating overhangs, swamps at sea level; oceans and caves normal.
@@ -383,3 +385,15 @@ Kragnoth: Nether "villages" (research stations) spawning on/in the roof terrain 
   a `height_filter` spawn condition (floor y 33-90: no lava-sea floors, room for the buildings). beard_box kept; the
   hall (start, no stilts) lands on the floor. coherence_audit reads delegating structures. Nether foundry unchanged
   (it's a bridge outpost over the lava sea by design). Untested in game.
+
+## Pass 9-96 (2026-11-29) - Incision: Eroded Yard out, gore kept as flesh pockets
+Kragnoth: Eroded Yard's weatherrack pillars run through the Nether roof; drop the biome, keep the gore/evil flavour that
+suits NeoVitae, drop the Thump (no drops) and the Mooch.
+- The biome: Incision injects it into the Nether biome source in code at ServerAboutToStart (after Biome Replacer runs),
+  so it is swapped in kskills_perks 1.3.0 (`[worldgen] nether_biome_swaps`, default eroded_yard=crimson_forest).
+  **The pack needs kskills_perks 1.3.0** (Kragnoth builds + uploads it).
+- NEW `tools/gen_pass9_96.py`: 12 Incision growths (blood stalks, gore drops/splats/sheds, carrion, hamstrings, eyes, lash
+  vines, mouths, incisors, nerves) re-placed in Crimson Forest, 4 (eyes, lash, nerves, carrion) at half density in Soul
+  Sand Valley; all share one noise_based_count so they cluster into pockets (peak ~40% of Incision's own density).
+  Spawns: Purger/See/Seer (crimson), See/Seer (soul sand). neoforge:none overrides of Incision's pillars, spikes, fill,
+  ceiling erosion, Mooch and Thump modifiers. Tune NOISE/PEAK at the top of the script. Untested in game.

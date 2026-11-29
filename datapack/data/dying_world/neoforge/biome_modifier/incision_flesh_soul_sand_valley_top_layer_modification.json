@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:soul_sand_valley",
+  "features": [
+    "dying_world:incision/soul_sand_valley/eyeballgrowth",
+    "dying_world:incision/soul_sand_valley/lashgrowth",
+    "dying_world:incision/soul_sand_valley/carrionsplat"
+  ],
+  "step": "top_layer_modification"
+}

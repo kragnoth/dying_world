@@ -1,0 +1,18 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "minecraft:soul_sand_valley",
+  "spawners": [
+    {
+      "type": "incision:see",
+      "weight": 2,
+      "minCount": 2,
+      "maxCount": 3
+    },
+    {
+      "type": "incision:seer",
+      "weight": 1,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

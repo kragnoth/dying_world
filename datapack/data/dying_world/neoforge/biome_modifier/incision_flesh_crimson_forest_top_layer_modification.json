@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:crimson_forest",
+  "features": [
+    "dying_world:incision/crimson_forest/goreysplatceiling",
+    "dying_world:incision/crimson_forest/carrionsplat",
+    "dying_world:incision/crimson_forest/blinkinghamstringgen",
+    "dying_world:incision/crimson_forest/eyeballgrowth",
+    "dying_world:incision/crimson_forest/lashgrowth"
+  ],
+  "step": "top_layer_modification"
+}
