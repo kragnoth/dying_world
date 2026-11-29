@@ -90,7 +90,8 @@ Generators need `reference/*.zip` (`tools/make_reference.py`). Superseded, don't
 - Stilts (9-76/9-77): sculk dig camp and Nether research station buildings no longer floating; stilts look right over drops.
 
 **To do**
-- **Coming soon:** Creative Engineering (waiting on its authors' OK; 0.31.0-alpha is in Kragnoth's test instance; its Mob Rules
+- **Coming soon:** Blightworks (Kragnoth's, awaiting CurseForge approval: add it from the export manifest + server-mods.txt
+  via `build.py add-mod` once a live update lists it; its jade/plugins entry is already in), Creative Engineering (waiting on its authors' OK; 0.31.0-alpha is in Kragnoth's test instance; its Mob Rules
   overrides and the Foundry-vision keep rule are already in) and Thaumaturge (soon TM). Re-add the CE jar to
   modpack/overrides/mods (or CurseForge) when it goes in.
 - Scrambled journals revealed by Wasteland Vision (designed, not built).
@@ -370,7 +371,7 @@ theirs: `/fill <from> <to> air replace minecraft:structure_void`.
 - Data: sunken_research_lab zombie spawns 1-2 (user_overrides); Mob Rules champion/elite rollers drop Hallmarked
   parcels (kubejs_base); NEW kubejs_base/data/creativeengineering/mobrules/* overrides (armed raiders/skeletons/zombies,
   far marksmen; inert until CE is in the pack).
-- Not taken (asked): blightworks-1.3.0.1.jar in overrides/mods, kubejs/data/incontrol_port.zip.
+- Not taken: blightworks-1.3.0.1.jar in overrides/mods (goes in via CurseForge once approved), kubejs/data/incontrol_port.zip (asked).
 
 
 ## Pass 9-95 (2026-11-29) - Nether stations on cavern floors
