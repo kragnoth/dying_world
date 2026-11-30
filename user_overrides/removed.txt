@@ -26,3 +26,4 @@ towns_and_towers/worldgen/structure_set/towers.json
 towns_and_towers/worldgen/structure_set/towns.json
 watchtower_building/worldgen/structure_set/abandoned_watchtower.json
 watchtower_building/worldgen/structure_set/fresh_watchtower.json
+cultivar/worldgen/structure_set/derelict_conservatories.json

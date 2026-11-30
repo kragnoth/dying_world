@@ -211,3 +211,9 @@
 	locked_uniques = ["revenants_shroud", "kiln_hook", "hollow_bell"]
 	#Hallmarked set whose pieces (and the locked uniques) go cold on released players
 	hollowed_set = "hallmarked.set.hollowed"
+
+[worldgen]
+	#Nether biomes to replace after other mods inject theirs, as "from=to".
+	#The replacement takes the same climate slot; only new chunks change. Empty list = off.
+	#Default: Incision's Eroded Yard (pillars through the roof) becomes Crimson Forest.
+	nether_biome_swaps = ["incision:eroded_yard=minecraft:crimson_forest"]

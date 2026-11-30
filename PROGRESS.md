@@ -18,7 +18,10 @@ A dying world: everything should feel like it belongs. Tar, oil, spirits, biomes
 structures are disabled; ours replace them under `dying_world`. The look is Wasteland Vision's job (client-side): the
 Occult Foundry vision is forced on for everyone and is also the endgame's mark. Structures carry the real mechanics.
 
-## Current state - 1.0.6 Alpha (2026-11-26)
+## Current state - 1.0.0 Beta (2026-11-30): final release of this cycle
+Gearwright's Hollow is finished at 1.0.0 Beta. Development continues in the prequel, Gearwright's Incursions
+(https://github.com/kragnoth/Gearwrights-Incursions); this repo and kragnoth/gearwrights-hollow are frozen history.
+### Previous state - 1.0.6 Alpha (2026-11-26)
 - Minecraft 1.21.1, NeoForge 21.1.262, 254 CurseForge projects (`modpack/manifest.json`). Data pack format 48.
 - Datapack: survivor/abandoned villages in our gradient style for all five families plus rare styles, landmarks, scavenger
   strongholds, research gates and stations (Overworld/Nether/End), the Nether foundry (replaces the fortress), proving
@@ -397,3 +400,18 @@ suits NeoVitae, drop the Thump (no drops) and the Mooch.
   Sand Valley; all share one noise_based_count so they cluster into pockets (peak ~40% of Incision's own density).
   Spawns: Purger/See/Seer (crimson), See/Seer (soul sand). neoforge:none overrides of Incision's pillars, spikes, fill,
   ceiling erosion, Mooch and Thump modifiers. Tune NOISE/PEAK at the top of the script. Untested in game.
+
+## Pass 9-97 (2026-11-30) - 1.0.0 Beta: final export merged, quest repairs from Incursions
+Kragnoth: finish this phase of Gearwright's Hollow (all his mods released); carry over the Incursions quest repairs for
+missing structures; mark the first beta release.
+- Export merge (modpack/): manifest (Blightworks 1.0.0.1 and Creative Engineering 0.30.2-alpha added, Cog & Cultivar
+  0.2.21, kskills_perks 1.3.1, Neko's Deer Creeper resource pack), modlist, 239 config files from the playtest instance
+  (runtime junk skipped: *.bak, jei world/server, Wasteland Vision generated files), options.txt (Neko's pack enabled,
+  key binds), kubejs/assets optifine cem creeper model; server-mods.txt updated for the 4 jars.
+- Quest repairs (Incursions I-15): Tar and Spirits' 4 structure quests (researcher_cabin, wayside_shrine, drowned_radio,
+  charnel_crypt) used Tarbound advancements for Tarbound's own structures, whose sets are empty here (the dying_world
+  copies spawn) -> structure tasks on the dying_world copies. Seed and Sprocket's Derelict Conservatory quest needs
+  cultivar:derelict_conservatory, whose set was disabled -> Cog & Cultivar's own set is enabled again:
+  `cultivar/worldgen/structure_set/derelict_conservatories.json` added to user_overrides/removed.txt (**DELETED** from
+  datapack/ and kubejs/data) and dropped from docs/disabled_structure_sets.txt. New chunks only.
+- Version 1.0.0 Beta (manifest); git tag v1.0.0-beta here and in kragnoth/gearwrights-hollow.

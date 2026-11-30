@@ -1,0 +1,71 @@
+[arsenal]
+	#Grenades and rockets break blocks. Off: they hurt and knock back entities only.
+	explosivesBreakBlocks = false
+	#Flamethrowers and flares set blocks alight. Off: they only burn what they hit.
+	fireSpreads = false
+	#Fast rounds draw a glowing trace through the air (sent to nearby players each tick). Off: no trace.
+	tracers = true
+	#Mobs holding a gun shoot it (any mob with goal-based AI: zombies, skeletons, illagers, most modded mobs).
+	#How they get one is up to the pack: Mob Rules (Creative Engineering ships default rules for it), another mod, or commands.
+	mobsUseGuns = true
+	#Multiplies armed mobs' spread (1 = as on Normal; lower is more accurate). Difficulty and mob tags scale it further.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	mobSpread = 1.0
+	#Multiplies armed mobs' time between shots (1 = as on Normal; higher shoots slower).
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	mobFireDelay = 1.0
+	#How much of a gun's condition one Oil Can dose (50 mB of lubricant) restores (0.25 = a quarter).
+	#Oil a gun by holding the Oil Can on the cursor and right-clicking the gun in an inventory (or the other way round).
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	oilRepairPerDose = 0.25
+	#Chance an enderman teleports away from a fast round (balls, shot, cartridges, heavy rounds) instead of being hit.
+	#Vanilla endermen dodge every projectile: 1.0 keeps that. Rockets, grenades, harpoons, flares and flame are always dodged.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	endermanDodge = 0.25
+
+#Gun damage. Every multiplier covers everything a gun does: direct hits, pellets, grenade and rocket bursts,
+#relic arcs and the rest. Guns ignore vanilla's own difficulty scaling: these settings replace it.
+[damage]
+	#Multiplies damage from players' guns (against anything).
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	playerGunDamage = 1.0
+	#Multiplies damage from mobs' guns (against anything).
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	mobGunDamage = 1.0
+	#On Peaceful: multiplies damage from mobs' guns to players (after mobGunDamage).
+	# Default: 0.0
+	# Range: 0.0 ~ 100.0
+	mobVsPlayerPeaceful = 0.0
+	#On Easy: multiplies damage from mobs' guns to players (after mobGunDamage).
+	# Default: 0.5
+	# Range: 0.0 ~ 100.0
+	mobVsPlayerEasy = 0.5
+	#On Normal: multiplies damage from mobs' guns to players (after mobGunDamage).
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	mobVsPlayerNormal = 1.0
+	#On Hard: multiplies damage from mobs' guns to players (after mobGunDamage).
+	# Default: 1.5
+	# Range: 0.0 ~ 100.0
+	mobVsPlayerHard = 1.5
+
+[equipment]
+	#Players may hide any worn equipment slot (head, chest, legs, feet; armour from any mod, elytra, heads)
+	#with the check boxes on the inventory's armour slots. Cosmetic only: hidden items still protect.
+	#false: no boxes, and everything shows for everyone.
+	allowHidingEquipment = true
+	#A full lava suit (every worn armour piece in the item tag creativeengineering:lava_suit; the Foundry Plate)
+	#is immune to lava, fire and hot floors and moves this many times faster through lava (vanilla 1.0).
+	# Default: 1.75
+	# Range: 1.0 ~ 4.0
+	lavaSuitSpeed = 1.75
+	#How far (blocks) a full lava suit's wearer sees with their head in lava (vanilla: about 1, 3 with fire resistance).
+	# Default: 20.0
+	# Range: 1.0 ~ 64.0
+	lavaSuitView = 20.0

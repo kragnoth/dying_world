@@ -424,10 +424,9 @@
 				xp: 60
 			}]
 			tasks: [{
-				advancement: "tarbound:researcher_cabin"
-				criterion: ""
 				id: "5BDEAA02467C02AA"
-				type: "advancement"
+				structure: "dying_world:researcher_cabin"
+				type: "structure"
 			}]
 			x: -1.0d
 			y: 3.5d
@@ -444,10 +443,9 @@
 				xp: 60
 			}]
 			tasks: [{
-				advancement: "tarbound:wayside_shrine"
-				criterion: ""
 				id: "067A479D5BB85F88"
-				type: "advancement"
+				structure: "dying_world:wayside_shrine"
+				type: "structure"
 			}]
 			x: 1.0d
 			y: 3.5d
@@ -464,10 +462,9 @@
 				xp: 60
 			}]
 			tasks: [{
-				advancement: "tarbound:drowned_radio"
-				criterion: ""
 				id: "3FEE7D6FD004495F"
-				type: "advancement"
+				structure: "dying_world:drowned_radio"
+				type: "structure"
 			}]
 			x: 3.0d
 			y: 3.5d
@@ -484,10 +481,9 @@
 				xp: 60
 			}]
 			tasks: [{
-				advancement: "tarbound:charnel_crypt"
-				criterion: ""
 				id: "1772E0F3C60EB46E"
-				type: "advancement"
+				structure: "dying_world:charnel_crypt"
+				type: "structure"
 			}]
 			x: 5.0d
 			y: 3.5d

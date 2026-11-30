@@ -4,7 +4,6 @@ autumnity:maple_huts
 caverns_and_chasms:forges
 caverns_and_chasms:tin_monoliths
 caverns_and_chasms:vaults
-cultivar:derelict_conservatories
 environmental:log_cabins
 minecraft:abandoned_camp
 minecraft:ancient_cities

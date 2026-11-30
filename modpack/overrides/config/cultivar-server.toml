@@ -160,10 +160,6 @@
 	# Default: 6
 	# Range: 1 ~ 10000
 	fertilizerOdds = 6
-	#Cycles a mature crop next to a breeding bed waits before harvest, so the grafting frame can use it as a parent.
-	# Default: 10
-	# Range: 0 ~ 10000
-	breedHoldCycles = 10
 	#Weeds on crops in a Planter Bed, relative to plain soil: 0 = none (a tended bed; any blight
 	#already there is cleared), 1 = as on soil. Trial Beds never grow weeds.
 	# Default: 0.0
@@ -190,3 +186,10 @@
 	# Default: 256
 	# Range: 1 ~ 100000
 	workBudgetPerTick = 256
+
+[seed_vault]
+	#Most distinct seeds (genome + assayed or not) one Seed Vault holds. Identical seeds stack without
+	#limit, so this bounds save size and screen data, not seed count.
+	# Default: 4096
+	# Range: 16 ~ 65536
+	maxGenomes = 4096

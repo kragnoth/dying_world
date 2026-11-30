@@ -1,0 +1,4 @@
+[visuals]
+	#Animate diesel engine valve gear (the rocker arms nod while running).
+	#Purely visual: off freezes them. Stress, fuel and speed are unaffected.
+	animateEngines = true

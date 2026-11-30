@@ -1,0 +1,112 @@
+[drop]
+	#Percent chance (0-100) that a Wither Skeleton drops Witherbile on death. No player kill required.
+	# Default: 10.0
+	# Range: 0.0 ~ 100.0
+	witherSkeletonWeightPercent = 10.0
+	#Percent chance (0-100) that a blighted mob drops a Tarbound Weakened Soul when killed.
+	#Only used when Tarbound is installed. Grinder Head kills count.
+	# Default: 2.0
+	# Range: 0.0 ~ 100.0
+	weakenedSoulPercent = 2.0
+
+[soil]
+	#Master switch for Grave Loam slow (random-tick) spread. Witherbile bursts always run.
+	spreadEnabled = true
+	#Master switch for Grave Loam mob spawning.
+	spawningEnabled = true
+	#Max loose blighted mobs near a loam block before it stops spawning. Belt cargo is never counted.
+	# Default: 10
+	# Range: 0 ~ 200
+	maxLooseMobs = 10
+	#Horizontal radius for the nearby-mob count.
+	# Default: 8.0
+	# Range: 1.0 ~ 64.0
+	localRadius = 8.0
+	#Safety valve: max loose blighted mobs per dimension, shared by every farm. The per-area cap (maxLooseMobs) is the real limit; keep this high so one big farm cannot starve others.
+	# Default: 1000
+	# Range: 0 ~ 20000
+	maxTotalLooseMobs = 1000
+	#Before each spread conversion, post NeoForge's BlockEvent.EntityPlaceEvent (no entity) so claim/protection mods that cancel it can stop loam creeping onto protected land. Turn off if another mod misbehaves on a null-entity place event.
+	respectProtection = true
+	#Dimension ids where Grave Loam is inert: no spread and no spawning (Witherbile can still convert blocks). Example: ["minecraft:the_end"]. Empty by default.
+	dimensionBlacklist = []
+	#Slow spread only runs when the light level above the block is at or below this.
+	# Default: 4
+	# Range: 0 ~ 15
+	lightGate = 4
+	#Spawn weight of the slime (Slime Loam) or magma cube (Magma Loam, Nether only) added to the biome's
+	#monster list. Most overworld monsters are 100, so 100 means about one spawn in six is the variant's mob.
+	# Default: 100
+	# Range: 1 ~ 10000
+	variantMobWeight = 100
+
+[blight]
+	#Apply the attack and speed bonus to blighted mobs.
+	bonusEnabled = true
+	#Attack damage bonus (ADD_MULTIPLIED_BASE, 1.5 = +150%).
+	# Default: 1.5
+	# Range: 0.0 ~ 20.0
+	bonusStrength = 1.5
+	#Movement speed bonus (ADD_MULTIPLIED_BASE, 0.2 = +20%).
+	# Default: 0.2
+	# Range: 0.0 ~ 5.0
+	bonusSpeed = 0.2
+	#Lifetime of loose blighted mobs in ticks (600 = 30 s). Belt cargo has none.
+	# Default: 600
+	# Range: 20 ~ 1000000
+	looseLifetimeTicks = 600
+
+[belt]
+	#Belts carry players (not while sneaking or flying).
+	pushPlayers = true
+	#Belts carry dropped items.
+	pushItems = true
+
+[grinder]
+	#Damage per hit at 16 RPM (the first step).
+	# Default: 2.0
+	# Range: 0.0 ~ 1000.0
+	damageAt16 = 2.0
+	#Damage per hit at 256 RPM (a diamond sword is 7). Steps in between are linear, one per 16 RPM.
+	# Default: 7.0
+	# Range: 0.0 ~ 1000.0
+	damageAt256 = 7.0
+	#Extra damage for every further 16 RPM past 256 (like Sharpness).
+	# Default: 0.5
+	# Range: 0.0 ~ 1000.0
+	damagePerStepBeyond = 0.5
+	#Ticks between hits.
+	# Default: 10
+	# Range: 1 ~ 200
+	hitIntervalTicks = 10
+	#The grinder also hurts players.
+	damagesPlayers = false
+	#Damage per hit by a Grinder Head riding a moving contraption (bearing, gantry, piston, train).
+	#It has no RPM of its own there; it cuts while the contraption moves. Default = 128 RPM on a placed head.
+	# Default: 4.5
+	# Range: 0.0 ~ 1000.0
+	contraptionDamage = 4.5
+	#Stress impact at 1 RPM (Create's mechanical saw is 4).
+	# Default: 8.0
+	# Range: 0.0 ~ 1000.0
+	stressImpact = 8.0
+	#Experience points per Create experience nugget when a grinder kill drops XP.
+	# Default: 3
+	# Range: 1 ~ 100
+	xpPerNugget = 3
+	#Which hit mobs ignore the grinder instead of targeting it (like Create's ignoreDeployerAttacks).
+	#ALL = none retaliate; EXPLODERS = creepers and the blightworks:grinder_no_aggro entity tag; NONE = all retaliate.
+	#Allowed Values: ALL, EXPLODERS, NONE
+	ignoreGrinderAttacks = "EXPLODERS"
+	#Slots in each Grinder Head's kill storage (default = one Create item vault block).
+	#Kill drops and XP nuggets go in; what does not fit drops in the world. 0 = no storage, everything drops.
+	#Existing heads keep their size if this is lowered (no items are lost) and grow if it is raised.
+	# Default: 20
+	# Range: 0 ~ 2048
+	storageSlots = 20
+
+[gloom]
+	#Gloom Lantern reach in blocks: loam within it spawns and spreads as if dark, whatever the light.
+	# Default: 8.0
+	# Range: 1.0 ~ 32.0
+	radius = 8.0
